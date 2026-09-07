@@ -1,5 +1,5 @@
 --[[
-  FiveM Watchdog — by Sector 5 Development
+  FiveM Watchdog — by Serverside
   https://discord.gg/7w9NgEgvY6
 
   Server console capture and crash reporting.
@@ -127,7 +127,7 @@ if RegisterConsoleListener then
             end
         end
     end)
-    print('[FiveM Watchdog] console capture active - by Sector 5 Development')
+    print('[FiveM Watchdog] console capture active - by Serverside')
 else
     print('[s5-watchdog] RegisterConsoleListener is NOT available — capture is impossible on this build')
 end
@@ -159,6 +159,6 @@ RegisterCommand('watchdogtail', function(source, args)
     for i = math.max(1, #lines - n + 1), #lines do print('  ' .. lines[i]) end
 end, true)
 
-print(('[FiveM Watchdog by Sector 5 Development] started — sending %s, cooldown %ds, buffer %d lines')
+print(('[FiveM Watchdog by Serverside] started — sending %s, cooldown %ds, buffer %d lines')
     :format(Config.SendEnabled and 'ENABLED' or 'DISABLED (capture-only)',
             Config.CooldownSeconds, Config.BufferLines))

@@ -1,6 +1,6 @@
 # s5-watchdog — FiveM Watchdog
 
-### by [Sector 5 Development](https://discord.gg/7w9NgEgvY6)
+### by [Serverside](https://discord.gg/7w9NgEgvY6)
 
 **Your server crashed. txAdmin told you it went down. Nothing told you why.**
 
@@ -100,7 +100,7 @@ happened.
 |---|---|
 | **$25/month** per server | |
 | **$250/year** per server | two months free |
-| **Free** | included with any Sector 5 Development care plan |
+| **Free** | included with any Serverside care plan |
 | Setup | free |
 
 The resource in this repository is MIT licensed and always free. The subscription is
@@ -112,7 +112,7 @@ for the diagnosis service it talks to.
 
 ## Support
 
-Open a ticket in [the Sector 5 Development Discord](https://discord.gg/7w9NgEgvY6).
+Open a ticket in [the Serverside Discord](https://discord.gg/7w9NgEgvY6).
 
 Issues and pull requests against this resource are welcome. If Watchdog misdiagnosed
 a crash on your server, that is the most useful thing you can report — the rule
@@ -123,7 +123,7 @@ running it.
 
 ## Who builds this
 
-**Sector 5 Development** — FiveM deployment and server work, on live servers with real
+**Serverside** — FiveM deployment and server work, on live servers with real
 players. Watchdog exists because the failures in its rule library are ones we had to
 diagnose ourselves, at 2am, on servers people were playing on.
 

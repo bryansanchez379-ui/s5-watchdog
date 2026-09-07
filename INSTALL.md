@@ -1,5 +1,5 @@
 # FiveM Watchdog
-### by Sector 5 Development
+### by Serverside
 
 *FiveM servers built, optimized, and maintained right.*
 
@@ -67,8 +67,8 @@ Restart the server, or run `refresh` then `ensure s5-watchdog` in the live conso
 You should see:
 
 ```
-[FiveM Watchdog] console capture active - by Sector 5 Development
-[FiveM Watchdog by Sector 5 Development] started — sending false, cooldown 600s, buffer 2500 lines
+[FiveM Watchdog] console capture active - by Serverside
+[FiveM Watchdog by Serverside] started — sending false, cooldown 600s, buffer 2500 lines
 ```
 
 Now type this in the **server console**:
@@ -181,7 +181,7 @@ Your FXServer build does not expose console capture. Tell us and we will refund 
 
 ## Support
 
-Open a ticket in the Sector 5 Development Discord: **https://discord.gg/7w9NgEgvY6**
+Open a ticket in the Serverside Discord: **https://discord.gg/7w9NgEgvY6**
 
 Include your server name and, if something failed, the exact console line. That is usually
 enough to fix it in one reply.
@@ -190,7 +190,7 @@ enough to fix it in one reply.
 
 <div align="center">
 
-**FiveM Watchdog** · built and maintained by **Sector 5 Development**
+**FiveM Watchdog** · built and maintained by **Serverside**
 
 Server builds · script installs · vehicle packs · graphics packs · Discord buildouts
 
